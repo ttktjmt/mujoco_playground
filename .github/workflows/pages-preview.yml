@@ -16,8 +16,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # A branch cut from upstream's gh-pages, which serves playground.mujoco.org.
-  SITE_REF: claude/focused-brahmagupta-11bfiz
+  # A commit of claude/focused-brahmagupta-11bfiz, a branch cut from upstream's
+  # gh-pages (which serves playground.mujoco.org), so each preview records what it shows.
+  SITE_REF: c03a0d3f9736dc9854f69c0bcf8b1216e69dfd7c
 
 jobs:
   build:

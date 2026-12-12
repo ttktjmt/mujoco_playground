@@ -18,7 +18,7 @@ concurrency:
 env:
   # A commit of claude/focused-brahmagupta-11bfiz, a branch cut from upstream's
   # gh-pages (which serves playground.mujoco.org), so each preview records what it shows.
-  SITE_REF: c03a0d3f9736dc9854f69c0bcf8b1216e69dfd7c
+  SITE_REF: 79b63bf317e537c8ce01bf288b1cf99d12cae9c5
 
 jobs:
   build:
